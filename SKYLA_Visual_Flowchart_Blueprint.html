@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SKYLA AI TRAVELS — Large A3 Blueprint Flowchart</title>
+  <style>
+    @page { size: A3 landscape; margin: 10mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: #070709;
+      background-image:
+        linear-gradient(rgba(212, 166, 74, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 166, 74, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: #FDFBF7;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .sheet {
+      max-width: 1540px;
+      margin: 0 auto 32px auto;
+      background: rgba(12, 12, 16, 0.96);
+      border: 2px solid #D4A64A;
+      border-radius: 18px;
+      padding: 28px 34px;
+      box-shadow: 0 0 50px rgba(212, 166, 74, 0.14);
+      page-break-after: always;
+    }
+    .sheet:last-child { page-break-after: auto; margin-bottom: 0; }
+    .header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid rgba(212, 166, 74, 0.35);
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+    .blueprint-tag {
+      font-family: 'Consolas', monospace;
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: #D4A64A;
+      text-transform: uppercase;
+      border: 1px solid rgba(212, 166, 74, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(212, 166, 74, 0.1);
+    }
+    h1 {
+      margin: 6px 0 0 0;
+      font-size: 28px;
+      letter-spacing: 0.5px;
+      color: #FDFBF7;
+    }
+    h1 span { color: #D4A64A; }
+    .meta {
+      text-align: right;
+      font-family: 'Consolas', monospace;
+      font-size: 13px;
+      color: #a1a1aa;
+      line-height: 1.6;
+    }
+    .meta strong { color: #F5D58A; }
+    svg { width: 100%; height: auto; display: block; }
+    .node { transition: filter 0.2s ease; cursor: pointer; }
+    .node:hover { filter: drop-shadow(0 0 10px rgba(212, 166, 74, 0.55)); }
+    .legend {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px dashed rgba(212, 166, 74, 0.3);
+      font-family: 'Consolas', monospace;
+      font-size: 13px;
+      color: #e4e4e7;
+    }
+    .dot {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SHEET 1: LARGE 4-LANE SWIMLANE SYSTEM ARCHITECTURE -->
+  <div class="sheet">
+    <div class="header-bar">
+      <div>
+        <span class="blueprint-tag">A3 Blueprint Sheet 01 // Cross-Layer System Swimlanes</span>
+        <h1>SKYLA AI <span>TRAVELS</span> — Full-Stack Architecture Swimlanes</h1>
+      </div>
+      <div class="meta">
+        <div>STACK: <strong>HTML5 • CSS3 • Tailwind CSS • Vanilla JS • Python • FastAPI • MongoDB</strong></div>
+        <div>PORTS: <strong>Frontend :5175</strong> | <strong>Backend :8000</strong></div>
+      </div>
+    </div>
+
+    <svg viewBox="0 0 1440 760" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+      <defs>
+        <marker id="arrGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 1 L10 5 L0 9 z" fill="#D4A64A"/>
+        </marker>
+        <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 1 L10 5 L0 9 z" fill="#38bdf8"/>
+        </marker>
+        <marker id="arrEmerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 1 L10 5 L0 9 z" fill="#34d399"/>
+        </marker>
+      </defs>
+
+      <!-- Swimlane 1: User / Browser UI -->
+      <rect x="10" y="10" width="1420" height="170" rx="14" fill="#0f1117" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="10" y="10" width="165" height="170" rx="14" fill="#0c1b29"/>
+      <text x="92" y="85" fill="#38bdf8" font-size="16" font-weight="bold" text-anchor="middle">LANE 1</text>
+      <text x="92" y="110" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">USER / UI</text>
+
+      <!-- Swimlane 2: Vanilla JS & Vite -->
+      <rect x="10" y="198" width="1420" height="170" rx="14" fill="#12100b" stroke="#D4A64A" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="10" y="198" width="165" height="170" rx="14" fill="#211a0d"/>
+      <text x="92" y="273" fill="#F5D58A" font-size="16" font-weight="bold" text-anchor="middle">LANE 2</text>
+      <text x="92" y="298" fill="#fef3c7" font-size="15" font-weight="bold" text-anchor="middle">JS ENGINE</text>
+
+      <!-- Swimlane 3: FastAPI REST -->
+      <rect x="10" y="386" width="1420" height="170" rx="14" fill="#0d1512" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="10" y="386" width="165" height="170" rx="14" fill="#0b241b"/>
+      <text x="92" y="461" fill="#34d399" font-size="16" font-weight="bold" text-anchor="middle">LANE 3</text>
+      <text x="92" y="486" fill="#d1fae5" font-size="15" font-weight="bold" text-anchor="middle">FASTAPI API</text>
+
+      <!-- Swimlane 4: MongoDB -->
+      <rect x="10" y="574" width="1420" height="174" rx="14" fill="#140f17" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="10" y="574" width="165" height="174" rx="14" fill="#23122d"/>
+      <text x="92" y="650" fill="#c084fc" font-size="16" font-weight="bold" text-anchor="middle">LANE 4</text>
+      <text x="92" y="675" fill="#f3e8ff" font-size="15" font-weight="bold" text-anchor="middle">MONGODB DB</text>
+
+      <!-- Lane 1 Nodes -->
+      <g class="node">
+        <rect x="200" y="34" width="265" height="122" rx="12" fill="#151c28" stroke="#38bdf8" stroke-width="2"/>
+        <text x="332" y="68" fill="#38bdf8" font-size="16" font-weight="bold" text-anchor="middle">1. Open Website (:5175)</text>
+        <text x="332" y="95" fill="#e2e8f0" font-size="13.5" text-anchor="middle">HTML5 + CSS3 + Tailwind CSS</text>
+        <text x="332" y="118" fill="#94a3b8" font-size="12.5" text-anchor="middle">4K Hero Videos + Top Places + Packages</text>
+        <text x="332" y="138" fill="#94a3b8" font-size="12" text-anchor="middle">Instant Dark Load (Zero CSS Flash)</text>
+      </g>
+      <g class="node">
+        <rect x="500" y="34" width="275" height="122" rx="12" fill="#151c28" stroke="#38bdf8" stroke-width="2"/>
+        <text x="637" y="68" fill="#38bdf8" font-size="16" font-weight="bold" text-anchor="middle">2. Travel Studio &amp; Booking</text>
+        <text x="637" y="95" fill="#e2e8f0" font-size="13.5" text-anchor="middle">Flights &amp; Cruise Ships Only</text>
+        <text x="637" y="118" fill="#94a3b8" font-size="12.5" text-anchor="middle">Cabin Class + Special Add-Ons</text>
+        <text x="637" y="138" fill="#94a3b8" font-size="12" text-anchor="middle">Live Rupee (₹) Total &amp; Booking Modal</text>
+      </g>
+      <g class="node">
+        <rect x="810" y="34" width="280" height="122" rx="12" fill="#151c28" stroke="#38bdf8" stroke-width="2"/>
+        <text x="950" y="68" fill="#38bdf8" font-size="16" font-weight="bold" text-anchor="middle">3. Traveler Reviews (#reviews)</text>
+        <text x="950" y="95" fill="#e2e8f0" font-size="13.5" text-anchor="middle">Returned Traveler Feedback</text>
+        <text x="950" y="118" fill="#94a3b8" font-size="12.5" text-anchor="middle">Country Filter Pills + Star Rating</text>
+        <text x="950" y="138" fill="#94a3b8" font-size="12" text-anchor="middle">Post New Review Directly to DB</text>
+      </g>
+      <g class="node">
+        <rect x="1125" y="34" width="280" height="122" rx="12" fill="#151c28" stroke="#38bdf8" stroke-width="2"/>
+        <text x="1265" y="68" fill="#38bdf8" font-size="16" font-weight="bold" text-anchor="middle">4. AI Assistant &amp; Admin</text>
+        <text x="1265" y="95" fill="#e2e8f0" font-size="13.5" text-anchor="middle">Floating AI Travel Chat + Saved Trips</text>
+        <text x="1265" y="118" fill="#94a3b8" font-size="12.5" text-anchor="middle">Admin Shortcut: Ctrl + Shift + A</text>
+        <text x="1265" y="138" fill="#94a3b8" font-size="12" text-anchor="middle">Password: admin / skyla2026</text>
+      </g>
+
+      <!-- Lane 2 Nodes -->
+      <g class="node">
+        <rect x="200" y="222" width="265" height="122" rx="12" fill="#1d180e" stroke="#D4A64A" stroke-width="2"/>
+        <text x="332" y="256" fill="#F5D58A" font-size="16" font-weight="bold" text-anchor="middle">main.js &amp; sections.js</text>
+        <text x="332" y="283" fill="#f4f4f5" font-size="13.5" text-anchor="middle">Dual-Buffer 4K Video Engine</text>
+        <text x="332" y="306" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Renders Odyssey, Studio, Catalogue</text>
+        <text x="332" y="326" fill="#a1a1aa" font-size="12" text-anchor="middle">Comparator &amp; Reviews + Sound FX</text>
+      </g>
+      <g class="node">
+        <rect x="500" y="222" width="275" height="122" rx="12" fill="#1d180e" stroke="#D4A64A" stroke-width="2"/>
+        <text x="637" y="256" fill="#F5D58A" font-size="16" font-weight="bold" text-anchor="middle">modals.js &amp; currency.js</text>
+        <text x="637" y="283" fill="#f4f4f5" font-size="13.5" text-anchor="middle">Booking Modal + Confetti Burst</text>
+        <text x="637" y="306" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Generates SKYLA-XXXXXX Code</text>
+        <text x="637" y="326" fill="#a1a1aa" font-size="12" text-anchor="middle">Formats Indian Rupee (en-IN)</text>
+      </g>
+      <g class="node">
+        <rect x="810" y="222" width="280" height="122" rx="12" fill="#1d180e" stroke="#D4A64A" stroke-width="2"/>
+        <text x="950" y="256" fill="#F5D58A" font-size="16" font-weight="bold" text-anchor="middle">api.js (Fetch REST Client)</text>
+        <text x="950" y="283" fill="#f4f4f5" font-size="13.5" text-anchor="middle">Async JSON Requests to /api/*</text>
+        <text x="950" y="306" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Vite Dev Proxy Routes → Port 8000</text>
+        <text x="950" y="326" fill="#a1a1aa" font-size="12" text-anchor="middle">Offline Fallback Reviews Support</text>
+      </g>
+      <g class="node">
+        <rect x="1125" y="222" width="280" height="122" rx="12" fill="#1d180e" stroke="#D4A64A" stroke-width="2"/>
+        <text x="1265" y="256" fill="#F5D58A" font-size="16" font-weight="bold" text-anchor="middle">Security &amp; Auth Gate</text>
+        <text x="1265" y="283" fill="#f4f4f5" font-size="13.5" text-anchor="middle">Admin Password Verification</text>
+        <text x="1265" y="306" fill="#a1a1aa" font-size="12.5" text-anchor="middle">escapeHtml() XSS Protection</text>
+        <text x="1265" y="326" fill="#a1a1aa" font-size="12" text-anchor="middle">Clean State Management</text>
+      </g>
+
+      <!-- Lane 3 Nodes -->
+      <g class="node">
+        <rect x="200" y="410" width="275" height="122" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="337" y="444" fill="#34d399" font-size="16" font-weight="bold" text-anchor="middle">POST / GET /api/bookings</text>
+        <text x="337" y="471" fill="#d1fae5" font-size="13.5" text-anchor="middle">Pydantic BookingRequest Schema</text>
+        <text x="337" y="494" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Saves Reservation + Timestamp</text>
+        <text x="337" y="514" fill="#a7f3d0" font-size="12" text-anchor="middle">Returns Confirmation JSON</text>
+      </g>
+      <g class="node">
+        <rect x="510" y="410" width="285" height="122" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="652" y="444" fill="#34d399" font-size="16" font-weight="bold" text-anchor="middle">GET / POST /api/reviews</text>
+        <text x="652" y="471" fill="#d1fae5" font-size="13.5" text-anchor="middle">Auto-Seeds 6 Verified Reviews</text>
+        <text x="652" y="494" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Validates Rating (1–5) &amp; Story</text>
+        <text x="652" y="514" fill="#a7f3d0" font-size="12" text-anchor="middle">Sorts Newest Reviews First</text>
+      </g>
+      <g class="node">
+        <rect x="830" y="410" width="270" height="122" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="965" y="444" fill="#34d399" font-size="16" font-weight="bold" text-anchor="middle">POST /api/ai/chat &amp; /trips</text>
+        <text x="965" y="471" fill="#d1fae5" font-size="13.5" text-anchor="middle">AI Route &amp; Budget Planner</text>
+        <text x="965" y="494" fill="#a7f3d0" font-size="12.5" text-anchor="middle">GET / DELETE /api/trips</text>
+        <text x="965" y="514" fill="#a7f3d0" font-size="12" text-anchor="middle">GET /api/countries &amp; /cities</text>
+      </g>
+      <g class="node">
+        <rect x="1135" y="410" width="270" height="122" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="1270" y="444" fill="#34d399" font-size="15.5" font-weight="bold" text-anchor="middle">/api/admin/database-inspector</text>
+        <text x="1270" y="471" fill="#d1fae5" font-size="13.5" text-anchor="middle">Read-Only Collection Audit</text>
+        <text x="1270" y="494" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Returns Counts + Live Records</text>
+        <text x="1270" y="514" fill="#a7f3d0" font-size="12" text-anchor="middle">GET /api/health Status</text>
+      </g>
+
+      <!-- Lane 4 Nodes -->
+      <g class="node">
+        <rect x="200" y="598" width="365" height="124" rx="12" fill="#21142a" stroke="#c084fc" stroke-width="2"/>
+        <text x="382" y="632" fill="#c084fc" font-size="16" font-weight="bold" text-anchor="middle">bookings &amp; saved_trips Collections</text>
+        <text x="382" y="660" fill="#f3e8ff" font-size="13.5" text-anchor="middle">Stores Customer Trip Bookings &amp; Saved Plans</text>
+        <text x="382" y="684" fill="#d8b4fe" font-size="12.5" text-anchor="middle">Persisted in backend/data/skyla_mongo.json</text>
+        <text x="382" y="704" fill="#d8b4fe" font-size="12" text-anchor="middle">Supports Full CRUD Operations</text>
+      </g>
+      <g class="node">
+        <rect x="605" y="598" width="380" height="124" rx="12" fill="#21142a" stroke="#c084fc" stroke-width="2"/>
+        <text x="795" y="632" fill="#c084fc" font-size="16" font-weight="bold" text-anchor="middle">reviews Collection</text>
+        <text x="795" y="660" fill="#f3e8ff" font-size="13.5" text-anchor="middle">Verified Post-Trip Traveler Reviews &amp; Ratings</text>
+        <text x="795" y="684" fill="#d8b4fe" font-size="12.5" text-anchor="middle">Pre-Seeded + Live User Submissions</text>
+        <text x="795" y="704" fill="#d8b4fe" font-size="12" text-anchor="middle">Indexed by Destination &amp; Timestamp</text>
+      </g>
+      <g class="node">
+        <rect x="1025" y="598" width="380" height="124" rx="12" fill="#21142a" stroke="#c084fc" stroke-width="2"/>
+        <text x="1215" y="632" fill="#c084fc" font-size="16" font-weight="bold" text-anchor="middle">Master Travel Catalog (6 Collections)</text>
+        <text x="1215" y="660" fill="#f3e8ff" font-size="13.5" text-anchor="middle">countries • cities • attractions</text>
+        <text x="1215" y="684" fill="#d8b4fe" font-size="12.5" text-anchor="middle">accommodations • food_options • transport_options</text>
+        <text x="1215" y="704" fill="#d8b4fe" font-size="12" text-anchor="middle">Auto-Migrated on Backend Startup</text>
+      </g>
+
+      <!-- Vertical Arrows -->
+      <line x1="332" y1="156" x2="332" y2="220" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+      <line x1="637" y1="156" x2="637" y2="220" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+      <line x1="950" y1="156" x2="950" y2="220" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+      <line x1="1265" y1="156" x2="1265" y2="220" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+
+      <line x1="337" y1="344" x2="337" y2="408" stroke="#D4A64A" stroke-width="2.2" marker-end="url(#arrGold)"/>
+      <line x1="652" y1="344" x2="652" y2="408" stroke="#D4A64A" stroke-width="2.2" marker-end="url(#arrGold)"/>
+      <line x1="965" y1="344" x2="965" y2="408" stroke="#D4A64A" stroke-width="2.2" marker-end="url(#arrGold)"/>
+      <line x1="1270" y1="344" x2="1270" y2="408" stroke="#D4A64A" stroke-width="2.2" marker-end="url(#arrGold)"/>
+
+      <line x1="382" y1="532" x2="382" y2="596" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+      <line x1="795" y1="532" x2="795" y2="596" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+      <line x1="1215" y1="532" x2="1215" y2="596" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+    </svg>
+
+    <div class="legend">
+      <span><span class="dot" style="background:#38bdf8"></span>UI Presentation Layer (HTML5 + Tailwind CSS)</span>
+      <span><span class="dot" style="background:#D4A64A"></span>Vanilla JS ES6+ Modules</span>
+      <span><span class="dot" style="background:#34d399"></span>FastAPI REST Endpoints</span>
+      <span><span class="dot" style="background:#c084fc"></span>MongoDB NoSQL Collections</span>
+    </div>
+  </div>
+
+  <!-- SHEET 2: LARGE HUB-AND-SPOKE ECOSYSTEM MAP -->
+  <div class="sheet">
+    <div class="header-bar">
+      <div>
+        <span class="blueprint-tag">A3 Blueprint Sheet 02 // Hub-and-Spoke Ecosystem Map</span>
+        <h1>SKYLA AI <span>TRAVELS</span> — Interactive Module &amp; Feature Hub</h1>
+      </div>
+      <div class="meta">
+        <div>CORE CONTROLLER: <strong>frontend/src/js/main.js</strong></div>
+        <div>ADMIN ACCESS: <strong>Ctrl + Shift + A</strong> (Password: <strong>admin</strong>)</div>
+      </div>
+    </div>
+
+    <svg viewBox="0 0 1440 760" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+      <!-- Radial Spokes from Center (720, 380) -->
+      <line x1="720" y1="380" x2="220" y2="120" stroke="#D4A64A" stroke-width="2.2" stroke-dasharray="7,5"/>
+      <line x1="720" y1="380" x2="220" y2="380" stroke="#D4A64A" stroke-width="2.2" stroke-dasharray="7,5"/>
+      <line x1="720" y1="380" x2="220" y2="640" stroke="#D4A64A" stroke-width="2.2" stroke-dasharray="7,5"/>
+      <line x1="720" y1="380" x2="720" y2="95" stroke="#38bdf8" stroke-width="2.5"/>
+      <line x1="720" y1="380" x2="720" y2="665" stroke="#34d399" stroke-width="2.5"/>
+      <line x1="720" y1="380" x2="1220" y2="120" stroke="#D4A64A" stroke-width="2.2" stroke-dasharray="7,5"/>
+      <line x1="720" y1="380" x2="1220" y2="380" stroke="#D4A64A" stroke-width="2.2" stroke-dasharray="7,5"/>
+      <line x1="720" y1="380" x2="1220" y2="640" stroke="#c084fc" stroke-width="2.5"/>
+
+      <!-- Center Hub -->
+      <circle cx="720" cy="380" r="135" fill="#141108" stroke="#D4A64A" stroke-width="4"/>
+      <circle cx="720" cy="380" r="120" fill="none" stroke="#F5D58A" stroke-width="1.5" stroke-dasharray="4,4"/>
+      <text x="720" y="355" fill="#F5D58A" font-size="22" font-weight="bold" text-anchor="middle">SKYLA AI CORE</text>
+      <text x="720" y="385" fill="#FDFBF7" font-size="16" text-anchor="middle">main.js Controller</text>
+      <text x="720" y="412" fill="#a1a1aa" font-size="13.5" text-anchor="middle">Pure HTML5 + Vanilla JS</text>
+      <text x="720" y="432" fill="#D4A64A" font-size="12.5" text-anchor="middle">Tailwind CSS + FastAPI</text>
+
+      <!-- Left Cards -->
+      <g class="node">
+        <rect x="40" y="55" width="360" height="130" rx="14" fill="#101014" stroke="#D4A64A" stroke-width="2"/>
+        <text x="220" y="92" fill="#F5D58A" font-size="17" font-weight="bold" text-anchor="middle">1. 4K Hero &amp; World Tour</text>
+        <text x="220" y="122" fill="#e4e4e7" font-size="13.5" text-anchor="middle">#hero &amp; #odyssey • 15 World Destinations</text>
+        <text x="220" y="148" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Dual-Buffer Video + Weather &amp; Altitude</text>
+      </g>
+
+      <g class="node">
+        <rect x="40" y="315" width="360" height="130" rx="14" fill="#101014" stroke="#D4A64A" stroke-width="2"/>
+        <text x="220" y="352" fill="#F5D58A" font-size="17" font-weight="bold" text-anchor="middle">2. Travel Studio (Flight &amp; Ship)</text>
+        <text x="220" y="382" fill="#e4e4e7" font-size="13.5" text-anchor="middle">#configurator • Flights &amp; Cruise Ships Only</text>
+        <text x="220" y="408" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Cabin Class + Add-Ons + Instant ₹ Total</text>
+      </g>
+
+      <g class="node">
+        <rect x="40" y="575" width="360" height="130" rx="14" fill="#101014" stroke="#D4A64A" stroke-width="2"/>
+        <text x="220" y="612" fill="#F5D58A" font-size="17" font-weight="bold" text-anchor="middle">3. Tour Packages &amp; Comparator</text>
+        <text x="220" y="642" fill="#e4e4e7" font-size="13.5" text-anchor="middle">#catalogue &amp; #comparator</text>
+        <text x="220" y="668" fill="#a1a1aa" font-size="12.5" text-anchor="middle">8 Curated Holidays + Side-by-Side Comparison</text>
+      </g>
+
+      <!-- Top & Bottom Cards -->
+      <g class="node">
+        <rect x="520" y="25" width="400" height="115" rx="14" fill="#0d1722" stroke="#38bdf8" stroke-width="2"/>
+        <text x="720" y="62" fill="#38bdf8" font-size="17" font-weight="bold" text-anchor="middle">Navbar &amp; Saved Trips Drawer</text>
+        <text x="720" y="90" fill="#e2e8f0" font-size="13.5" text-anchor="middle">Smooth Navigation • Export JSON • Delete Trip</text>
+        <text x="720" y="114" fill="#94a3b8" font-size="12.5" text-anchor="middle">Connected to GET / DELETE /api/trips</text>
+      </g>
+
+      <g class="node">
+        <rect x="510" y="615" width="420" height="120" rx="14" fill="#0d1b15" stroke="#34d399" stroke-width="2"/>
+        <text x="720" y="652" fill="#34d399" font-size="17" font-weight="bold" text-anchor="middle">4. Returned Traveler Reviews</text>
+        <text x="720" y="680" fill="#d1fae5" font-size="13.5" text-anchor="middle">#reviews • Country Filter + Star Rating Picker</text>
+        <text x="720" y="704" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Submit New Review → POST /api/reviews (MongoDB)</text>
+      </g>
+
+      <!-- Right Cards -->
+      <g class="node">
+        <rect x="1040" y="55" width="360" height="130" rx="14" fill="#101014" stroke="#D4A64A" stroke-width="2"/>
+        <text x="1220" y="92" fill="#F5D58A" font-size="17" font-weight="bold" text-anchor="middle">5. Trip Booking Modal</text>
+        <text x="1220" y="122" fill="#e4e4e7" font-size="13.5" text-anchor="middle">POST /api/bookings → MongoDB</text>
+        <text x="1220" y="148" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Confetti Animation + SKYLA-XXXXXX Code</text>
+      </g>
+
+      <g class="node">
+        <rect x="1040" y="315" width="360" height="130" rx="14" fill="#101014" stroke="#D4A64A" stroke-width="2"/>
+        <text x="1220" y="352" fill="#F5D58A" font-size="17" font-weight="bold" text-anchor="middle">6. AI Travel Assistant</text>
+        <text x="1220" y="382" fill="#e4e4e7" font-size="13.5" text-anchor="middle">Floating Button → POST /api/ai/chat</text>
+        <text x="1220" y="408" fill="#a1a1aa" font-size="12.5" text-anchor="middle">Quick Prompts + Smart Holiday Plans</text>
+      </g>
+
+      <g class="node">
+        <rect x="1040" y="575" width="360" height="130" rx="14" fill="#1b1124" stroke="#c084fc" stroke-width="2"/>
+        <text x="1220" y="612" fill="#c084fc" font-size="17" font-weight="bold" text-anchor="middle">7. Admin Database Console</text>
+        <text x="1220" y="642" fill="#f3e8ff" font-size="13.5" text-anchor="middle">Shortcut: Ctrl + Shift + A</text>
+        <text x="1220" y="668" fill="#d8b4fe" font-size="12.5" text-anchor="middle">Password Gate → View All 9 Collections</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- SHEET 3: DETAILED END-TO-END ACTION FLOWCHART -->
+  <div class="sheet">
+    <div class="header-bar">
+      <div>
+        <span class="blueprint-tag">A3 Blueprint Sheet 03 // Detailed End-to-End User &amp; Admin Workflows</span>
+        <h1>SKYLA AI <span>TRAVELS</span> — Booking, Reviews &amp; Admin Security Flow</h1>
+      </div>
+      <div class="meta">
+        <div>BOOKINGS: <strong>POST /api/bookings</strong></div>
+        <div>REVIEWS: <strong>POST /api/reviews</strong></div>
+      </div>
+    </div>
+
+    <svg viewBox="0 0 1440 720" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+      <defs>
+        <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 1 L10 5 L0 9 z" fill="#D4A64A"/>
+        </marker>
+      </defs>
+
+      <!-- Workflow 1: Trip Booking -->
+      <text x="35" y="42" fill="#F5D58A" font-size="18" font-weight="bold">WORKFLOW A — FLIGHT / SHIP SELECTION &amp; TRIP BOOKING</text>
+      <g class="node">
+        <rect x="35" y="65" width="235" height="125" rx="12" fill="#141418" stroke="#D4A64A" stroke-width="2"/>
+        <text x="152" y="102" fill="#F5D58A" font-size="15" font-weight="bold" text-anchor="middle">1. Choose Travel Mode</text>
+        <text x="152" y="130" fill="#e4e4e7" font-size="13" text-anchor="middle">Travel Studio / Packages</text>
+        <text x="152" y="152" fill="#a1a1aa" font-size="12" text-anchor="middle">Pick Flight or Cruise Ship</text>
+      </g>
+      <line x1="270" y1="127" x2="320" y2="127" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="325" y="65" width="245" height="125" rx="12" fill="#141418" stroke="#D4A64A" stroke-width="2"/>
+        <text x="447" y="102" fill="#F5D58A" font-size="15" font-weight="bold" text-anchor="middle">2. Open Booking Modal</text>
+        <text x="447" y="130" fill="#e4e4e7" font-size="13" text-anchor="middle">Enter Name, Email, Phone</text>
+        <text x="447" y="152" fill="#a1a1aa" font-size="12" text-anchor="middle">Travel Date &amp; Preferences</text>
+      </g>
+      <line x1="570" y1="127" x2="620" y2="127" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="625" y="65" width="255" height="125" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="752" y="102" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">3. POST /api/bookings</text>
+        <text x="752" y="130" fill="#d1fae5" font-size="13" text-anchor="middle">FastAPI Validates Payload</text>
+        <text x="752" y="152" fill="#a7f3d0" font-size="12" text-anchor="middle">Inserts into bookings Collection</text>
+      </g>
+      <line x1="880" y1="127" x2="930" y2="127" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="935" y="65" width="235" height="125" rx="12" fill="#21142a" stroke="#c084fc" stroke-width="2"/>
+        <text x="1052" y="102" fill="#c084fc" font-size="15" font-weight="bold" text-anchor="middle">4. Saved in MongoDB</text>
+        <text x="1052" y="130" fill="#f3e8ff" font-size="13" text-anchor="middle">skyla_mongo.json</text>
+        <text x="1052" y="152" fill="#d8b4fe" font-size="12" text-anchor="middle">Status: Confirmed</text>
+      </g>
+      <line x1="1170" y1="127" x2="1215" y2="127" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="1220" y="65" width="185" height="125" rx="12" fill="#1d180e" stroke="#F5D58A" stroke-width="2"/>
+        <text x="1312" y="102" fill="#F5D58A" font-size="15" font-weight="bold" text-anchor="middle">5. Confirmation</text>
+        <text x="1312" y="130" fill="#fef3c7" font-size="13" text-anchor="middle">SKYLA-XXXXXX</text>
+        <text x="1312" y="152" fill="#d4d4d8" font-size="12" text-anchor="middle">Confetti + Sound FX</text>
+      </g>
+
+      <!-- Workflow 2: Traveler Reviews -->
+      <text x="35" y="275" fill="#34d399" font-size="18" font-weight="bold">WORKFLOW B — RETURNED TRAVELERS' REVIEWS SUBMISSION</text>
+      <g class="node">
+        <rect x="35" y="298" width="235" height="125" rx="12" fill="#141418" stroke="#34d399" stroke-width="2"/>
+        <text x="152" y="335" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">1. Visit #reviews</text>
+        <text x="152" y="363" fill="#e4e4e7" font-size="13" text-anchor="middle">Filter by Country</text>
+        <text x="152" y="385" fill="#a1a1aa" font-size="12" text-anchor="middle">Read Verified Stories</text>
+      </g>
+      <line x1="270" y1="360" x2="320" y2="360" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="325" y="298" width="245" height="125" rx="12" fill="#141418" stroke="#34d399" stroke-width="2"/>
+        <text x="447" y="335" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">2. Write Review Form</text>
+        <text x="447" y="363" fill="#e4e4e7" font-size="13" text-anchor="middle">Pick 1–5 Gold Stars</text>
+        <text x="447" y="385" fill="#a1a1aa" font-size="12" text-anchor="middle">Name, City, Country, Story</text>
+      </g>
+      <line x1="570" y1="360" x2="620" y2="360" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="625" y="298" width="255" height="125" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="752" y="335" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">3. POST /api/reviews</text>
+        <text x="752" y="363" fill="#d1fae5" font-size="13" text-anchor="middle">Pydantic ReviewRequest</text>
+        <text x="752" y="385" fill="#a7f3d0" font-size="12" text-anchor="middle">Saves to reviews Collection</text>
+      </g>
+      <line x1="880" y1="360" x2="930" y2="360" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="935" y="298" width="235" height="125" rx="12" fill="#21142a" stroke="#c084fc" stroke-width="2"/>
+        <text x="1052" y="335" fill="#c084fc" font-size="15" font-weight="bold" text-anchor="middle">4. MongoDB Stored</text>
+        <text x="1052" y="363" fill="#f3e8ff" font-size="13" text-anchor="middle">Verified Badge Added</text>
+        <text x="1052" y="385" fill="#d8b4fe" font-size="12" text-anchor="middle">Timestamp Recorded</text>
+      </g>
+      <line x1="1170" y1="360" x2="1215" y2="360" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="1220" y="298" width="185" height="125" rx="12" fill="#1d180e" stroke="#F5D58A" stroke-width="2"/>
+        <text x="1312" y="335" fill="#F5D58A" font-size="15" font-weight="bold" text-anchor="middle">5. Live UI Card</text>
+        <text x="1312" y="363" fill="#fef3c7" font-size="13" text-anchor="middle">Instant Grid Update</text>
+        <text x="1312" y="385" fill="#d4d4d8" font-size="12" text-anchor="middle">Avg Rating Updated</text>
+      </g>
+
+      <!-- Workflow 3: Admin Security Gate -->
+      <text x="35" y="508" fill="#c084fc" font-size="18" font-weight="bold">WORKFLOW C — ADMIN DATABASE CONSOLE SECURITY GATE</text>
+      <g class="node">
+        <rect x="35" y="532" width="235" height="125" rx="12" fill="#141418" stroke="#c084fc" stroke-width="2"/>
+        <text x="152" y="569" fill="#c084fc" font-size="15" font-weight="bold" text-anchor="middle">1. Press Ctrl+Shift+A</text>
+        <text x="152" y="597" fill="#e4e4e7" font-size="13" text-anchor="middle">Hidden Admin Shortcut</text>
+        <text x="152" y="619" fill="#a1a1aa" font-size="12" text-anchor="middle">Zero Public DB Buttons</text>
+      </g>
+      <line x1="270" y1="594" x2="320" y2="594" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="325" y="532" width="245" height="125" rx="12" fill="#141418" stroke="#c084fc" stroke-width="2"/>
+        <text x="447" y="569" fill="#c084fc" font-size="15" font-weight="bold" text-anchor="middle">2. Password Gate</text>
+        <text x="447" y="597" fill="#e4e4e7" font-size="13" text-anchor="middle">admin or skyla2026</text>
+        <text x="447" y="619" fill="#a1a1aa" font-size="12" text-anchor="middle">Blocks Unauthorized Access</text>
+      </g>
+      <line x1="570" y1="594" x2="620" y2="594" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="625" y="532" width="320" height="125" rx="12" fill="#10211a" stroke="#34d399" stroke-width="2"/>
+        <text x="785" y="569" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">3. GET /api/admin/database-inspector</text>
+        <text x="785" y="597" fill="#d1fae5" font-size="13" text-anchor="middle">Fetches All 9 MongoDB Collections</text>
+        <text x="785" y="619" fill="#a7f3d0" font-size="12" text-anchor="middle">Bookings, Reviews, Trips, Countries</text>
+      </g>
+      <line x1="945" y1="594" x2="995" y2="594" stroke="#D4A64A" stroke-width="2.4" marker-end="url(#arr3)"/>
+
+      <g class="node">
+        <rect x="1000" y="532" width="405" height="125" rx="12" fill="#1d180e" stroke="#F5D58A" stroke-width="2"/>
+        <text x="1202" y="569" fill="#F5D58A" font-size="15" font-weight="bold" text-anchor="middle">4. Live Searchable Data Table</text>
+        <text x="1202" y="597" fill="#fef3c7" font-size="13" text-anchor="middle">Inspect Bookings, Reviews &amp; Travel Catalog</text>
+        <text x="1202" y="619" fill="#d4d4d8" font-size="12" text-anchor="middle">Read-Only Safe View + Live Refresh</text>
+      </g>
+    </svg>
+  </div>
+
+</body>
+</html>
